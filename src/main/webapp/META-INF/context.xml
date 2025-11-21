@@ -1,0 +1,8 @@
+<Context path="/ToDoTask-ajp">
+  <Resource name="jdbc/todoDS" auth="Container"
+            type="javax.sql.DataSource"
+            maxTotal="20" maxIdle="10" maxWaitMillis="-1"
+            username="postgres" password="54321"
+            driverClassName="org.postgresql.Driver"
+            url="jdbc:postgresql://localhost:5432/ToDoList"/>
+</Context>
